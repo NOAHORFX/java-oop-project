@@ -1,11 +1,7 @@
-# AOOP Coursework
+# Java Object-Oriented Programming
 
-Java coursework for an Advanced Object-Oriented Programming module.
+Java projects and exercises covering object-oriented programming concepts.
 
 ## Contents
 
-- `AOOP_WORK/` — coursework source code and supporting files.
-
-## Status
-
-Coursework materials kept for reference.
+- `AOOP_WORK/` — source code and supporting files.
